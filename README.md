@@ -38,9 +38,13 @@ uv run --no-project --with numpy --with matplotlib --with scipy --with sympy pyt
 
 Writes the `.html` and `.pdf` next to the Markdown (math rendered by MathJax, diagrams by Mermaid, both at build time).
 
-## Contributing
+## Read It Online
 
-Corrections and improvements are welcome; see [`CONTRIBUTING.md`](CONTRIBUTING.md).
+The latest edition of this guide, and the rest of the series, is free at **[proenough.com/guides](https://proenough.com/guides/)**.
+
+## Suggest a Change
+
+Corrections and improvements are welcome. [Open an issue](../../issues/new/choose) to flag a mistake, or send a pull request that edits `pro-enough-calculus-guide.md` (the HTML and PDF are rebuilt after merging). See [`CONTRIBUTING.md`](CONTRIBUTING.md) for the details.
 
 ## License
 
