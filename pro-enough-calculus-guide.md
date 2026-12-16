@@ -2397,8 +2397,8 @@ The single best habit to keep: whenever you meet a formula, ask "what is changin
 - **Bisection method:** root finding by repeatedly halving an interval where the sign changes.
 
 ### C
-- **CAS (Computer Algebra System):** software doing exact symbolic math (SymPy, Mathematica, Maxima).
 - **Calculus of variations:** optimizing over functions rather than numbers.
+- **CAS (Computer Algebra System):** software doing exact symbolic math (SymPy, Mathematica, Maxima).
 - **Chain rule:** derivative of a composition: $f'(g(x))\,g'(x)$.
 - **Concave up / down:** bending like a cup ($f''>0$) or a cap ($f''<0$).
 - **Constant of integration ($C$):** the arbitrary constant in an indefinite integral; physically, an initial value.
@@ -2422,18 +2422,18 @@ The single best habit to keep: whenever you meet a formula, ask "what is changin
 
 ### E
 - **$e$:** Euler's number, about 2.71828; the base whose exponential is its own derivative.
+- **Elementary function:** one built from powers, roots, exp, log and trig by arithmetic and composition.
 - **Epsilon-delta ($\varepsilon$-$\delta$):** the precise definition of a limit.
 - **erf (error function):** named non-elementary integral of $e^{-x^2}$.
 - **Euler's formula:** $e^{i\theta} = \cos\theta + i\sin\theta$.
 - **Extreme Value Theorem:** a continuous function on a closed interval has a max and a min.
-- **Elementary function:** one built from powers, roots, exp, log and trig by arithmetic and composition.
 
 ### F
-- **Finite difference:** derivative estimate from nearby samples.
 - **Fermi estimate:** a quick order-of-magnitude guess used to sanity-check answers.
+- **Finite difference:** derivative estimate from nearby samples.
 - **First / second derivative test:** classify critical points by a sign change of $f'$ / the sign of $f''$.
-- **Function:** rule giving exactly one output per input.
 - **FTC (Fundamental Theorem of Calculus):** differentiation and integration are inverses.
+- **Function:** rule giving exactly one output per input.
 
 ### G
 - **$g$:** gravitational acceleration, about 9.8 m/s² near Earth's surface.
@@ -2486,8 +2486,8 @@ The single best habit to keep: whenever you meet a formula, ask "what is changin
 ### N
 - **Newton's method:** root finding by following tangent lines.
 - **Normal (Gaussian) distribution:** the bell-curve density.
-- **NumPy:** Python numeric array library.
 - **Numerical integration / differentiation:** computing integrals / derivatives from numbers.
+- **NumPy:** Python numeric array library.
 
 ### O
 - **$O(h^n)$ (big-O):** error shrinks like $h^n$.
@@ -2520,9 +2520,9 @@ The single best habit to keep: whenever you meet a formula, ask "what is changin
 - **Round-off error:** error from finite-precision arithmetic.
 
 ### S
-- **S-curve profile:** jerk-limited motion: ramp, hold, ramp acceleration.
 - **Savitzky–Golay filter:** smoothing (or differentiating) by local polynomial least squares.
 - **SciPy:** Python scientific routines.
+- **S-curve profile:** jerk-limited motion: ramp, hold, ramp acceleration.
 - **Secant line:** line through two points of a curve.
 - **Sequence / series:** an ordered list / the sum of its terms.
 - **Shell method:** volume of revolution from cylindrical shells.
