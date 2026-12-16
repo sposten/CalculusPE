@@ -1221,7 +1221,7 @@ $$
 \bar{f} = \frac{1}{b-a}\int_a^b f(x)\,dx
 $$
 
-The average of $\sin x$ over one hump $[0, \pi]$ is $\frac{2}{\pi} \approx 0.637$. Average velocity over a trip is total distance over total time, which is exactly this formula with $f = v$.
+The average of $\sin x$ over one hump $[0, \pi]$ is $\frac{2}{\pi} \approx 0.637$. Average velocity over a trip is net displacement over total time, which is exactly this formula with $f = v$ (for total distance, integrate speed $\abs{v}$ instead).
 
 #### Probability Densities
 
