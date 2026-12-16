@@ -35,7 +35,7 @@ You'll rarely do a page of symbolic integration at work, but you'll constantly s
 
 1. **Around 250 BC, Archimedes** found the area of a parabolic segment by filling it with ever-smaller triangles and showing the total could only be one value. That "squeeze it with pieces that get smaller and smaller" move is the ancestor of the integral.
 2. **The 1660s, Isaac Newton** worked out his "method of fluxions" to describe motion and gravity: how quantities flow and change in time. He used it in his physics but was slow to publish the method itself.
-3. **1684, Gottfried Wilhelm Leibniz** independently published his version, with the notation we still use: $\dv{y}{x}$ for derivatives and the stretched S, $\int$, for "sum." His notation won because it is easy to calculate with.
+3. **1684–1686, Gottfried Wilhelm Leibniz** independently published his version (differential calculus in 1684, integrals in 1686), with the notation we still use: $\dv{y}{x}$ for derivatives and the stretched S, $\int$, for "sum." His notation won because it is easy to calculate with.
 4. **The priority fight** between Newton's and Leibniz's camps was bitter and lasted decades. Today both get credit: they discovered the same thing, from different directions.
 5. **The 1800s, Cauchy and then Weierstrass** made it rigorous. Early calculus used "infinitely small" quantities that nobody could define cleanly; they replaced them with **limits** and the precise $\varepsilon$-$\delta$ language you'll meet in Section 6.
 
