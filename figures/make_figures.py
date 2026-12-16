@@ -20,7 +20,7 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE.parent / "data"
 BLUE, RED, GREEN, INK, GREY = "#2563eb", "#dc2626", "#16a34a", "#0f172a", "#94a3b8"
 plt.rcParams.update({
-    "svg.fonttype": "none", "font.size": 11, "axes.labelsize": 11,
+    "svg.fonttype": "path", "font.size": 11, "axes.labelsize": 11,
     "axes.edgecolor": INK, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": INK,
     "axes.spines.top": False, "axes.spines.right": False, "figure.facecolor": "white",
     "legend.frameon": False, "lines.linewidth": 2,
@@ -29,7 +29,7 @@ plt.rcParams.update({
 
 def save(fig, name):
     fig.tight_layout()
-    fig.savefig(HERE / f"{name}.svg", format="svg")
+    fig.savefig(HERE / f"{name}.svg", format="svg", bbox_inches="tight", pad_inches=0.06)
     plt.close(fig)
     print("wrote", name)
 
@@ -81,7 +81,7 @@ def fig_sketch():
         a.plot(x, y, color=c); a.axhline(0, color=GREY, lw=0.8); a.set_ylabel(lab, fontsize=10)
     axs[0].plot([-1, 1], [2, -2], "o", color=RED)
     axs[0].annotate("local max", (-1, 2), (-2.2, 1.2), fontsize=9.5, arrowprops=dict(arrowstyle="->", color=INK))
-    axs[0].annotate("local min", (1, -2), (1.4, -1.0), fontsize=9.5, arrowprops=dict(arrowstyle="->", color=INK))
+    axs[0].annotate("local min", (1, -2), (1.35, -4.4), fontsize=9.5, arrowprops=dict(arrowstyle="->", color=INK))
     axs[0].plot([0], [0], "s", color=GREEN)
     axs[1].plot([-1, 1], [0, 0], "o", color=RED)
     axs[2].plot([0], [0], "s", color=GREEN)
@@ -243,7 +243,7 @@ def fig_elevator_jerk():
     ax.plot(t, j_raw, color=GREY, lw=0.5, label="np.gradient on raw data")
     ax.plot(tu, j_s, color=RED, lw=1.6, label="Savitzky-Golay derivative")
     ax.set_ylim(-6, 6); ax.set_xlabel("$t$ (s)"); ax.set_ylabel("jerk (m/s$^3$)")
-    ax.legend(fontsize=9.5, loc="upper right", ncol=2)
+    ax.legend(fontsize=9.5, loc="upper center", bbox_to_anchor=(0.5, 1.16), ncol=2)
     save(fig, "fig12_elevator_jerk")
 
 
@@ -264,7 +264,8 @@ def fig_min_jerk():
     fig, axs = plt.subplots(1, 2, figsize=(6.5, 3.0))
     axs[0].plot(t, v_s, color=BLUE, label="S-curve (real elevator)")
     axs[0].plot(t, v, color=RED, ls="--", label="minimum jerk")
-    axs[0].set_xlabel("$t$ (s)"); axs[0].set_ylabel("velocity (m/s)"); axs[0].legend(fontsize=9, loc="lower center")
+    axs[0].set_xlabel("$t$ (s)"); axs[0].set_ylabel("velocity (m/s)")
+    fig.legend(fontsize=9.5, loc="upper center", bbox_to_anchor=(0.52, 1.04), ncol=2)
     axs[1].plot(t, a_s, color=BLUE); axs[1].plot(t, acc, color=RED, ls="--")
     axs[1].set_xlabel("$t$ (s)"); axs[1].set_ylabel("acceleration (m/s$^2$)")
     save(fig, "fig13_min_jerk")
