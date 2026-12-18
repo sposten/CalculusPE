@@ -1944,7 +1944,7 @@ The bias-line result passes an independent check: we never forced the final velo
 
 #### Why Jerk?
 
-**Jerk** is the rate of change of acceleration, $j = \dv{a}{t}$, in m/s³. Your body tolerates steady acceleration well but notices sudden *changes* in it: jerk is what makes a ride feel abrupt. Elevator makers limit it on purpose, and lift ride-quality measurement standards (such as ISO 18738) treat jerk as a key quantity alongside acceleration and vibration.
+**Jerk** is the rate of change of acceleration, $j = \dv{a}{t}$, in m/s³. Your body tolerates steady acceleration well but notices sudden *changes* in it: jerk is what makes a ride feel abrupt. Elevator makers limit it on purpose, and lift ride-quality measurement standards (such as ISO 8100-34, formerly ISO 18738-1) treat jerk as a key quantity alongside acceleration and vibration.
 
 #### The Naive Way Fails
 
@@ -2456,7 +2456,7 @@ The single best habit to keep: whenever you meet a formula, ask "what is changin
 - **Instantaneous rate of change:** the derivative.
 - **Integral test:** $\sum f(n)$ and $\int f\,dx$ converge together (positive decreasing $f$).
 - **Integration by parts:** $\int u\,dv = uv - \int v\,du$.
-- **ISO 18738:** international standard family for measuring lift (elevator) ride quality.
+- **ISO 8100-34 (formerly ISO 18738-1):** international standard for measuring lift (elevator) ride quality.
 - **IVT (Intermediate Value Theorem):** a continuous function takes every value between its endpoint values.
 
 ### J
