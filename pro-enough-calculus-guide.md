@@ -119,7 +119,7 @@ A **function** is a machine: put in an input, get exactly one output. We write $
 
 Real functions you'll meet in this guide:
 
-- Height of a dropped ball: $s(t) = 4.9t^2$ meters after $t$ seconds (using $g \approx 9.8\ \text{m/s}^2$).
+- Distance a dropped ball has fallen: $s(t) = 4.9t^2$ meters after $t$ seconds (using $g \approx 9.8\ \text{m/s}^2$).
 - Money with continuous growth: $A(t) = A_0 e^{rt}$.
 - Phone accelerometer: $a(t)$, known only at sampled times, with noise. No formula at all.
 
