@@ -813,7 +813,7 @@ provided the right-hand limit exists. Intuition: near $a$, both $f$ and $g$ look
 1. $\displaystyle\lim_{x\to0}\frac{\sin x}{x}$: it's $\frac00$, so it equals $\lim_{x\to0}\frac{\cos x}{1} = 1$. (A fine check, though circular as a proof.)
 2. $\displaystyle\lim_{x\to0}\frac{e^x - 1 - x}{x^2}$: $\frac00$. Once: $\frac{e^x - 1}{2x}$, still $\frac00$. Twice: $\frac{e^x}{2} \to \frac12$.
 3. $\displaystyle\lim_{x\to0^+} x\ln x$: it's $0\cdot(-\infty)$. Rewrite as a fraction, $\frac{\ln x}{1/x}$, which is $\frac{-\infty}{\infty}$. Differentiate: $\frac{1/x}{-1/x^2} = -x \to 0$.
-4. **Growth ranking.** $\displaystyle\lim_{x\to\infty}\frac{x^{3}}{e^x}$: apply the rule three times to get $\frac{6}{e^x} \to 0$. Exponentials beat any power, and any power beats a logarithm. Memorize the ladder: $\ln x \ll x^p \ll e^x \ll x!$. It's the same ladder computer scientists use for algorithm running times.
+4. **Growth ranking.** $\displaystyle\lim_{x\to\infty}\frac{x^{3}}{e^x}$: apply the rule three times to get $\frac{6}{e^x} \to 0$. Exponentials beat any power, and any positive power beats a logarithm. Memorize the ladder (for $p > 0$): $\ln x \ll x^p \ll e^x \ll x!$. It's the same ladder computer scientists use for algorithm running times.
 
 ```python
 import sympy as sp
@@ -2305,7 +2305,7 @@ The single best habit to keep: whenever you meet a formula, ask "what is changin
 | Key limits | $\lim_{x\to0}\frac{\sin x}{x} = 1$, $\lim_{n\to\infty}(1+\frac1n)^n = e$ |
 | Continuity at $a$ | $\lim_{x\to a}f(x) = f(a)$ |
 | L'Hôpital ($\frac00$, $\frac\infty\infty$) | $\lim\frac fg = \lim\frac{f'}{g'}$ |
-| Growth ladder | $\ln x \ll x^p \ll e^x \ll x!$ |
+| Growth ladder ($p > 0$) | $\ln x \ll x^p \ll e^x \ll x!$ |
 
 ### Derivatives
 
